@@ -10,5 +10,4 @@ Operating costs of the image proxy are very low for us, the traffic is already p
 
 Try it for yourself, if you experience problems or if it doesn’t meet expectations, contact us.
 
-If you're however interested in running the source code yourself, please see:  
-[﻿https://imagesweserv.uservoice.com/knowledgebase/articles/254811-hosting-images-weserv-nl-on-your-own-server](https://imagesweserv.uservoice.com/knowledgebase/articles/254811-hosting-images-weserv-nl-on-your-own-server "Link: https://imagesweserv.uservoice.com/knowledgebase/articles/254811-hosting-images-weserv-nl-on-your-own-server")  
+If you're however interested in running the source code yourself, please see: [wiki/Hosting-images.weserv.nl-on-your-own-server](https://github.com/andrieslouw/imagesweserv/wiki/Hosting-images.weserv.nl-on-your-own-server)
