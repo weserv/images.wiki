@@ -1,4 +1,4 @@
-We offer this proxy only on the images.weserv.nl domain, and we offer it as-is. However, if you want to use it under your own (sub)domain, please see this knowledge base article: [wiki/Hosting-images.weserv.nl-on-your-own-server](https://github.com/andrieslouw/imagesweserv/wiki/Hosting-images.weserv.nl-on-your-own-server)
+We offer this proxy only on the images.weserv.nl domain, and we offer it as-is. However, if you want to use it under your own (sub)domain, please see this knowledge base article: [[Hosting-images.weserv.nl-on-your-own-server]]
 
 The goal of this proxy is reaching out to starting websites that don’t have the skills nor resources to script and host something themselves.
 
