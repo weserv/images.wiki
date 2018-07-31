@@ -4,4 +4,4 @@ If you’re however interested in running the source code yourself, and use the 
 
 [https://github.com/weserv/images](https://github.com/weserv/images)  
 
-The whole system is written in [PHP](http://php.net). Images.weserv.nl utilizes normal HTTP reverse proxy’s ([NGINX](http://nginx.org)) for caching and to perform well under excessive load.
+The whole system is written in [Lua](https://www.lua.org) since [API 4](https://github.com/weserv/images/issues/141) ([API 3](https://github.com/weserv/images/tree/3.x) was in [PHP](http://php.net)). Images.weserv.nl utilizes [NGINX](http://nginx.org) for caching and [OpenResty](https://openresty.org/en/) to perform well under excessive load.
