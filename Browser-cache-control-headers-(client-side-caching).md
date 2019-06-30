@@ -6,9 +6,9 @@ Consider the following Apache settings, these are identical to the NGINX-setting
 
     Header unset ETag
     FileETag None
-    Header set Cache-Control "max-age=2678400"
+    Header set Cache-Control "max-age=31536000"
 
-The first two rules disable ETags completely, so the browser is somewhat forced to listen to the Cache-Control header. The last rule tells the browser to cache the file 2678400 seconds, or 1 month.
+The first two rules disable ETags completely, so the browser is somewhat forced to listen to the Cache-Control header. The last rule tells the browser to cache the file 31536000 seconds, or 1 year.
 
 Optional, we use multiple servers to serve static content, and we are not sure about the last-modified times those servers report, because each has his own version of the cache, so we also use:
 
