@@ -37,11 +37,7 @@ These settings are used by us on lots of high-traffic websites, and disabling th
 The Yahoo Developer Network recommends turning off ETags because of this misbehavior:  
 [Best practices for speeding up your web site - Disable ETags](https://developer.yahoo.com/performance/rules.html#etags).
 
-Disabling Last-Modified will stop browsers from asking 304 Content Not Modified requests. In my
-experience this is positive, because the webserver has fewer requests to process, and browsers rely more
-on the Cache-Control settings you serve. But it may or may not suit you. Some browsers will try to
-validate assets every few minutes if you serve them a "Last-Modified" header, and that's why I would
-advise to disable the use of it completely.
+Disabling Last-Modified will stop browsers from asking 304 Content Not Modified requests. In my experience this is positive, because the webserver has fewer requests to process, and browsers rely more on the Cache-Control settings you serve. But it may or may not suit you. Some browsers will try to validate assets every few minutes if you serve them a "Last-Modified" header, and that's why I would advise to disable the use of it completely.
 
 If you want more information about the headers we serve, consider using [REDbot.org](https://redbot.org/) this will explain every header we serve, and why this is used. We also serve Cache-Control: public, this allows browsers to cache things even when accessing wsrv.nl over https://.
 
