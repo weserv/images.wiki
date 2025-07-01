@@ -4,4 +4,4 @@ We utilize the [proxy cache in nginx](https://blog.nginx.org/blog/nginx-caching-
 
 Our servers only initiate a refresh when all caches have expired, and only when the image is still being requested by end users.
 
-The rules we use for server-side caching are different from the ones you see in [the headers we provide for browsers](../Browser-cache-control-headers-(client-side-caching)).
+The rules we use for server-side caching are different from the ones you see in [the headers we provide for browsers](Browser-cache-control-headers-(client-side-caching)).
